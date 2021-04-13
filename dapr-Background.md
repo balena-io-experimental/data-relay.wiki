@@ -3,3 +3,10 @@
 dapr is an example implementation of the [Open Application Model](https://oam.dev/), which defines an application centric model for cloud (or edge in our case) applications.
 
 [Learning Dapr](https://www.oreilly.com/library/view/learning-dapr/9781492072416/) is a book from O'Reilly written by two of the developers of dapr.
+
+# Related Implementations
+
+Hashicorp [Waypoint](https://www.waypointproject.io) is more focused on providing a consistent flow across deployment platforms like EC2, GCP, or Kubernetes.
+
+[KubeVela](https://kubevela.io) aims to hide Kubernetes configuration from the application developer.
+
