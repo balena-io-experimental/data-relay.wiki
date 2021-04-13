@@ -2,7 +2,7 @@
 
 An application uses simple, standardized gRPC/HTTP messages/requests to push (egress) and pull (ingress) of application data via dapr. dapr provides a *sidecar* that manages the details of interacting with the service implementation. 
 
-This sidecar mechanism is generically useful. In fact it may allow us to provide a standard communication interface between balena blocks. For example, there may be various implementations of a video stream analyzer. If so, we could create dapr bindings for the analyzer implementations, and an application container need only ask generically for video processing, with the dapr bindings handling the details.
+This sidecar mechanism is generically useful. In fact it may allow us to provide a standard communication interface between balena blocks. For example, there may be various implementations of a video stream analyzer. If so, we could create dapr bindings for the analyzer implementations, and an application container need only ask generically for video processing, with the dapr bindings handling the details. This capability reduces that friction for the application builder.
 
 # References
 
