@@ -6,7 +6,7 @@ dapr is an example implementation of the [Open Application Model](https://oam.de
 
 # Related Implementations
 
-Hashicorp [Waypoint](https://www.waypointproject.io) is more focused on providing a consistent flow across deployment platforms like EC2, GCP, or Kubernetes.
+Hashicorp [Waypoint](https://www.waypointproject.io) is more focused on providing a consistent build-deploy-release flow across deployment platforms like EC2, GCP, or Kubernetes.
 
 [KubeVela](https://kubevela.io) aims to hide Kubernetes configuration from the application developer.
 
